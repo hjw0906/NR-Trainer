@@ -1,0 +1,19 @@
+{
+  "sample_only": true,
+  "player": {
+    "health": 75,
+    "condition": 72,
+    "exposure": 3,
+    "fatigue": 18
+  },
+  "resources": {
+    "ration": 2,
+    "filter": 1,
+    "parts": 3,
+    "cells": 2
+  },
+  "broadcast": {
+    "audience": 8,
+    "trust": 50
+  }
+}

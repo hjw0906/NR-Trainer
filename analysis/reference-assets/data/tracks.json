@@ -1,0 +1,5 @@
+[
+  {"id":"last_train", "title":"song.train", "mood":"steady", "audio":"res://audio/last_train.ogg"},
+  {"id":"glass_roof", "title":"song.glass", "mood":"quiet", "audio":"res://audio/glass_roof.ogg"},
+  {"id":"relay_lights", "title":"song.relay", "mood":"hope", "audio":"res://audio/relay_lights.ogg"}
+]

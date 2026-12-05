@@ -1,0 +1,194 @@
+{
+  "destination": "euljiro",
+  "travel": {
+    "out": 35,
+    "home": 40,
+    "route": 4,
+    "deadline": 1140
+  },
+  "initial": {
+    "health": 100,
+    "exposure": 0,
+    "charges": 3,
+    "condition": 72,
+    "range": 1
+  },
+  "actions": {
+    "talk": {
+      "minutes": 8
+    },
+    "evade": {
+      "minutes": 18,
+      "exposure": 3
+    },
+    "pulse": {
+      "minutes": 4,
+      "damage": 12
+    },
+    "ledger": {
+      "minutes": 12
+    },
+    "crates": {
+      "minutes": 15,
+      "loot": {
+        "ration": 2,
+        "filter": 1
+      }
+    },
+    "service": {
+      "minutes": 20,
+      "loot": {
+        "parts": 3,
+        "cells": 2
+      }
+    }
+  },
+  "depot_points": {
+    "gate": {
+      "spot": [
+        0.6,
+        -2.25
+      ],
+      "stand": [
+        0.4,
+        -0.4
+      ]
+    },
+    "ledger": {
+      "spot": [
+        1.55,
+        -7.45
+      ],
+      "stand": [
+        1.5,
+        -5.7
+      ]
+    },
+    "crates": {
+      "spot": [
+        -5.4,
+        -1.9
+      ],
+      "stand": [
+        -4,
+        -0.5
+      ]
+    },
+    "service": {
+      "spot": [
+        5.65,
+        -5.35
+      ],
+      "stand": [
+        4.2,
+        -4.25
+      ]
+    },
+    "exit": {
+      "spot": [
+        0,
+        5.8
+      ],
+      "stand": [
+        0,
+        4.25
+      ]
+    }
+  },
+  "spawn": [
+    0,
+    4.25,
+    0,
+    0
+  ],
+  "items": [
+    "ration",
+    "filter",
+    "parts",
+    "cells"
+  ],
+  "workshop": {
+    "meal": {
+      "item": "ration",
+      "cost": 1,
+      "stat": "health",
+      "gain": 22,
+      "max": 100
+    },
+    "filter": {
+      "item": "filter",
+      "cost": 1,
+      "stat": "exposure",
+      "gain": -12,
+      "max": 100
+    },
+    "repair": {
+      "item": "parts",
+      "cost": 1,
+      "stat": "condition",
+      "gain": 20,
+      "max": 100
+    },
+    "extend": {
+      "item": "parts",
+      "cost": 2,
+      "stat": "range",
+      "gain": 1,
+      "max": 3,
+      "required_condition": 80,
+      "audience": 8
+    }
+  },
+  "reports": {
+    "tickets": {
+      "copy": "field.tickets.copy",
+      "source": "field.tickets.source",
+      "follow": "field.tickets.follow"
+    },
+    "pickup": {
+      "copy": "field.pickup.copy",
+      "source": "field.pickup.source",
+      "follow": "field.pickup.follow"
+    },
+    "passage": {
+      "source": "market.passage.source",
+      "copy": "market.passage.copy",
+      "follow": "market.passage.follow",
+      "tape": "standoff",
+      "metric": "conflict",
+      "gain": 8
+    },
+    "accounts": {
+      "source": "market.accounts.source",
+      "copy": "market.accounts.copy",
+      "follow": "market.accounts.follow",
+      "tape": "standoff",
+      "metric": "conflict",
+      "gain": 6
+    },
+    "lamps": {
+      "source": "market.lamps.source",
+      "copy": "market.lamps.copy",
+      "follow": "market.lamps.follow",
+      "tape": "blackout",
+      "metric": "resources",
+      "gain": 7
+    },
+    "register": {
+      "source": "market.register.source",
+      "copy": "market.register.copy",
+      "follow": "market.register.follow",
+      "tape": "blackout",
+      "metric": "casualties",
+      "gain": 6
+    }
+  },
+  "late": {
+    "health": 12,
+    "condition": 10
+  },
+  "daily_wear": 4,
+  "exposure_interval": 30,
+  "guard_strength": 2,
+  "fatigue_threshold": 40
+}

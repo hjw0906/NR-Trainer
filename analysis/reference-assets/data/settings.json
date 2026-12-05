@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "free_time_real_seconds": 720.0,
+  "max_message_characters": 240,
+  "archive_limit": 64,
+  "comment_limit": 32,
+  "locale": "ko",
+  "frequency_mhz": 91.7,
+  "calendar_start": "2076-01-01T00:00:00"
+}

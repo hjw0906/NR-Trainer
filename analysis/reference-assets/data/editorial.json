@@ -1,0 +1,32 @@
+{
+  "initial": {
+    "trust": 60,
+    "audience": 128,
+    "condition": 50
+  },
+  "low_at": 45,
+  "high_at": 55,
+  "intents": {
+    "fact": {
+      "live_trust": 2,
+      "live_audience": 3,
+      "next_trust": 1,
+      "next_audience": 2,
+      "condition": 10
+    },
+    "hype": {
+      "live_trust": 0,
+      "live_audience": 12,
+      "next_trust": -7,
+      "next_audience": -9,
+      "condition": -11
+    },
+    "omit": {
+      "live_trust": 0,
+      "live_audience": 0,
+      "next_trust": -3,
+      "next_audience": -3,
+      "condition": -7
+    }
+  }
+}

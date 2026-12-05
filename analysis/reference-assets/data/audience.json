@@ -1,0 +1,9 @@
+{
+  "denominator": 40,
+  "low_amount": 1000,
+  "high_amount": 50000,
+  "ledger_limit": 60,
+  "recent_limit": 6,
+  "relay_url": "http://127.0.0.1:9175",
+  "speech_rate": 0.96
+}

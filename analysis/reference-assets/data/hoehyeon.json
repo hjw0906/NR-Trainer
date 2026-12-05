@@ -1,0 +1,132 @@
+{
+  "travel": {
+    "out": 45,
+    "home": 50,
+    "route": 5,
+    "deadline": 1140
+  },
+  "spawn": [
+    0,
+    8.1,
+    0,
+    0
+  ],
+  "bounds": [
+    -9.3,
+    9.3,
+    -12.0,
+    10.3
+  ],
+  "trigger_radius": 2.9,
+  "tense_below": 45,
+  "points": {
+    "square": {
+      "spot": [
+        0,
+        -1.2
+      ],
+      "stand": [
+        0,
+        1.05
+      ]
+    },
+    "stores": {
+      "spot": [
+        -6.8,
+        -4.5
+      ],
+      "stand": [
+        -5.4,
+        -3.1
+      ]
+    },
+    "repairs": {
+      "spot": [
+        6.8,
+        -7.2
+      ],
+      "stand": [
+        5.3,
+        -6.0
+      ]
+    },
+    "exit": {
+      "spot": [
+        0,
+        9.8
+      ],
+      "stand": [
+        0,
+        7.9
+      ]
+    }
+  },
+  "supplies": {
+    "stores": {
+      "minutes": 9,
+      "loot": {
+        "ration": 2,
+        "filter": 1
+      }
+    },
+    "repairs": {
+      "minutes": 13,
+      "loot": {
+        "parts": 2,
+        "cells": 1
+      }
+    }
+  },
+  "events": {
+    "standoff": {
+      "title": "event.standoff.title",
+      "body": "event.standoff.body",
+      "choices": {
+        "shelter": {
+          "label": "act.shelter",
+          "minutes": 18,
+          "report": "passage",
+          "health": -4
+        },
+        "verify": {
+          "label": "act.verify",
+          "minutes": 14,
+          "report": "accounts",
+          "exposure": 2
+        },
+        "leave": {
+          "label": "act.leave",
+          "minutes": 4,
+          "report": ""
+        }
+      }
+    },
+    "blackout": {
+      "title": "event.blackout.title",
+      "body": "event.blackout.body",
+      "choices": {
+        "lights": {
+          "label": "act.lights",
+          "minutes": 16,
+          "report": "lamps",
+          "health": -3
+        },
+        "names": {
+          "label": "act.names",
+          "minutes": 12,
+          "report": "register",
+          "exposure": 1
+        },
+        "leave": {
+          "label": "act.leave",
+          "minutes": 4,
+          "report": ""
+        }
+      }
+    }
+  },
+  "tapes": {
+    "standoff": "res://audio/market_standoff.ogg",
+    "blackout": "res://audio/market_blackout.ogg"
+  }
+}

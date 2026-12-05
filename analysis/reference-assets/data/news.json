@@ -1,0 +1,279 @@
+{
+  "order": [
+    "water",
+    "food",
+    "conflict",
+    "warhead",
+    "resources",
+    "casualties"
+  ],
+  "topics": {
+    "water": {
+      "place": "src2.water",
+      "metric": "metric.water",
+      "normal": [
+        "carts",
+        "pump"
+      ],
+      "low": "queue",
+      "high": "shared",
+      "follow": {
+        "fact": "follow2.water.fact",
+        "hype": "follow2.water.hype",
+        "omit": "follow2.water.omit"
+      }
+    },
+    "food": {
+      "place": "src2.food",
+      "metric": "metric.food",
+      "normal": [
+        "pot",
+        "bread"
+      ],
+      "low": "short",
+      "high": "covered",
+      "follow": {
+        "fact": "follow2.food.fact",
+        "hype": "follow2.food.hype",
+        "omit": "follow2.food.omit"
+      }
+    },
+    "conflict": {
+      "place": "src2.conflict",
+      "metric": "metric.conflict",
+      "normal": [
+        "closed",
+        "letter"
+      ],
+      "low": "divided",
+      "high": "notice",
+      "follow": {
+        "fact": "follow2.conflict.fact",
+        "hype": "follow2.conflict.hype",
+        "omit": "follow2.conflict.omit"
+      }
+    },
+    "warhead": {
+      "place": "src2.warhead",
+      "metric": "metric.warhead",
+      "normal": [
+        "board"
+      ],
+      "low": "rumour",
+      "high": "briefed",
+      "follow": {
+        "fact": "follow2.warhead.fact",
+        "hype": "follow2.warhead.hype",
+        "omit": "follow2.warhead.omit"
+      },
+      "opening": "found"
+    },
+    "resources": {
+      "place": "src2.resources",
+      "metric": "metric.resources",
+      "normal": [
+        "battery",
+        "cloth"
+      ],
+      "low": "unclaimed",
+      "high": "rota",
+      "follow": {
+        "fact": "follow2.resources.fact",
+        "hype": "follow2.resources.hype",
+        "omit": "follow2.resources.omit"
+      },
+      "monthly": true
+    },
+    "casualties": {
+      "place": "src2.casualties",
+      "metric": "metric.casualties",
+      "normal": [
+        "first",
+        "notes"
+      ],
+      "low": "uncertain",
+      "high": "checked",
+      "follow": {
+        "fact": "follow2.casualties.fact",
+        "hype": "follow2.casualties.hype",
+        "omit": "follow2.casualties.omit"
+      }
+    }
+  },
+  "reports": {
+    "water.carts": {
+      "title": "n.water.carts.title",
+      "body": "n.water.carts.body",
+      "night": "n.water.carts.night",
+      "fact": "n.water.carts.fact",
+      "hype": "n.water.carts.hype"
+    },
+    "water.pump": {
+      "title": "n.water.pump.title",
+      "body": "n.water.pump.body",
+      "night": "n.water.pump.night",
+      "fact": "n.water.pump.fact",
+      "hype": "n.water.pump.hype"
+    },
+    "water.queue": {
+      "title": "n.water.queue.title",
+      "body": "n.water.queue.body",
+      "night": "n.water.queue.night",
+      "fact": "n.water.queue.fact",
+      "hype": "n.water.queue.hype"
+    },
+    "water.shared": {
+      "title": "n.water.shared.title",
+      "body": "n.water.shared.body",
+      "night": "n.water.shared.night",
+      "fact": "n.water.shared.fact",
+      "hype": "n.water.shared.hype"
+    },
+    "food.pot": {
+      "title": "n.food.pot.title",
+      "body": "n.food.pot.body",
+      "night": "n.food.pot.night",
+      "fact": "n.food.pot.fact",
+      "hype": "n.food.pot.hype"
+    },
+    "food.bread": {
+      "title": "n.food.bread.title",
+      "body": "n.food.bread.body",
+      "night": "n.food.bread.night",
+      "fact": "n.food.bread.fact",
+      "hype": "n.food.bread.hype"
+    },
+    "food.short": {
+      "title": "n.food.short.title",
+      "body": "n.food.short.body",
+      "night": "n.food.short.night",
+      "fact": "n.food.short.fact",
+      "hype": "n.food.short.hype"
+    },
+    "food.covered": {
+      "title": "n.food.covered.title",
+      "body": "n.food.covered.body",
+      "night": "n.food.covered.night",
+      "fact": "n.food.covered.fact",
+      "hype": "n.food.covered.hype"
+    },
+    "conflict.closed": {
+      "title": "n.conflict.closed.title",
+      "body": "n.conflict.closed.body",
+      "night": "n.conflict.closed.night",
+      "fact": "n.conflict.closed.fact",
+      "hype": "n.conflict.closed.hype"
+    },
+    "conflict.letter": {
+      "title": "n.conflict.letter.title",
+      "body": "n.conflict.letter.body",
+      "night": "n.conflict.letter.night",
+      "fact": "n.conflict.letter.fact",
+      "hype": "n.conflict.letter.hype"
+    },
+    "conflict.divided": {
+      "title": "n.conflict.divided.title",
+      "body": "n.conflict.divided.body",
+      "night": "n.conflict.divided.night",
+      "fact": "n.conflict.divided.fact",
+      "hype": "n.conflict.divided.hype"
+    },
+    "conflict.notice": {
+      "title": "n.conflict.notice.title",
+      "body": "n.conflict.notice.body",
+      "night": "n.conflict.notice.night",
+      "fact": "n.conflict.notice.fact",
+      "hype": "n.conflict.notice.hype"
+    },
+    "warhead.found": {
+      "title": "n.warhead.found.title",
+      "body": "n.warhead.found.body",
+      "night": "n.warhead.found.night",
+      "fact": "n.warhead.found.fact",
+      "hype": "n.warhead.found.hype"
+    },
+    "warhead.board": {
+      "title": "n.warhead.board.title",
+      "body": "n.warhead.board.body",
+      "night": "n.warhead.board.night",
+      "fact": "n.warhead.board.fact",
+      "hype": "n.warhead.board.hype"
+    },
+    "warhead.rumour": {
+      "title": "n.warhead.rumour.title",
+      "body": "n.warhead.rumour.body",
+      "night": "n.warhead.rumour.night",
+      "fact": "n.warhead.rumour.fact",
+      "hype": "n.warhead.rumour.hype"
+    },
+    "warhead.briefed": {
+      "title": "n.warhead.briefed.title",
+      "body": "n.warhead.briefed.body",
+      "night": "n.warhead.briefed.night",
+      "fact": "n.warhead.briefed.fact",
+      "hype": "n.warhead.briefed.hype"
+    },
+    "resources.battery": {
+      "title": "n.resources.battery.title",
+      "body": "n.resources.battery.body",
+      "night": "n.resources.battery.night",
+      "fact": "n.resources.battery.fact",
+      "hype": "n.resources.battery.hype"
+    },
+    "resources.cloth": {
+      "title": "n.resources.cloth.title",
+      "body": "n.resources.cloth.body",
+      "night": "n.resources.cloth.night",
+      "fact": "n.resources.cloth.fact",
+      "hype": "n.resources.cloth.hype"
+    },
+    "resources.unclaimed": {
+      "title": "n.resources.unclaimed.title",
+      "body": "n.resources.unclaimed.body",
+      "night": "n.resources.unclaimed.night",
+      "fact": "n.resources.unclaimed.fact",
+      "hype": "n.resources.unclaimed.hype"
+    },
+    "resources.rota": {
+      "title": "n.resources.rota.title",
+      "body": "n.resources.rota.body",
+      "night": "n.resources.rota.night",
+      "fact": "n.resources.rota.fact",
+      "hype": "n.resources.rota.hype"
+    },
+    "casualties.first": {
+      "title": "n.casualties.first.title",
+      "body": "n.casualties.first.body",
+      "night": "n.casualties.first.night",
+      "fact": "n.casualties.first.fact",
+      "hype": "n.casualties.first.hype"
+    },
+    "casualties.notes": {
+      "title": "n.casualties.notes.title",
+      "body": "n.casualties.notes.body",
+      "night": "n.casualties.notes.night",
+      "fact": "n.casualties.notes.fact",
+      "hype": "n.casualties.notes.hype"
+    },
+    "casualties.uncertain": {
+      "title": "n.casualties.uncertain.title",
+      "body": "n.casualties.uncertain.body",
+      "night": "n.casualties.uncertain.night",
+      "fact": "n.casualties.uncertain.fact",
+      "hype": "n.casualties.uncertain.hype"
+    },
+    "casualties.checked": {
+      "title": "n.casualties.checked.title",
+      "body": "n.casualties.checked.body",
+      "night": "n.casualties.checked.night",
+      "fact": "n.casualties.checked.fact",
+      "hype": "n.casualties.checked.hype"
+    }
+  },
+  "legacy_follow": {
+    "weather": "follow.weather",
+    "supplies": "follow.supplies",
+    "signal": "follow.signal",
+    "music": "follow.music"
+  }
+}

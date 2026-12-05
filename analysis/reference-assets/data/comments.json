@@ -1,0 +1,427 @@
+{
+  "names": [
+    "name.dial",
+    "name.bridge",
+    "name.antenna",
+    "name.roof",
+    "name.vinyl",
+    "name.blue",
+    "name.needle",
+    "name.night",
+    "listener.name.0",
+    "listener.name.1",
+    "listener.name.2",
+    "listener.name.3",
+    "listener.name.4",
+    "listener.name.5",
+    "listener.name.6",
+    "listener.name.7",
+    "listener.name.8",
+    "listener.name.9",
+    "listener.name.10",
+    "listener.name.11"
+  ],
+  "rules": [
+    {
+      "requires": [
+        "dispatch:passage"
+      ],
+      "lines": [
+        "market.passage.reply1",
+        "market.passage.reply2"
+      ]
+    },
+    {
+      "requires": [
+        "dispatch:accounts"
+      ],
+      "lines": [
+        "market.accounts.reply1",
+        "market.accounts.reply2"
+      ]
+    },
+    {
+      "requires": [
+        "dispatch:lamps"
+      ],
+      "lines": [
+        "market.lamps.reply1",
+        "market.lamps.reply2"
+      ]
+    },
+    {
+      "requires": [
+        "dispatch:register"
+      ],
+      "lines": [
+        "market.register.reply1",
+        "market.register.reply2"
+      ]
+    },
+    {
+      "requires": [
+        "dispatch:tickets"
+      ],
+      "lines": [
+        "field.reply.ticket1",
+        "field.reply.ticket2",
+        "field.reply.ticket3",
+        "field.reply.ticket4"
+      ]
+    },
+    {
+      "requires": [
+        "dispatch:pickup"
+      ],
+      "lines": [
+        "field.reply.pickup1",
+        "field.reply.pickup2",
+        "field.reply.pickup3",
+        "field.reply.pickup4"
+      ]
+    },
+    {
+      "requires": [
+        "song:last_train"
+      ],
+      "lines": [
+        "c.train1",
+        "c.train2",
+        "c.train3",
+        "c.train4",
+        "c.train5"
+      ]
+    },
+    {
+      "requires": [
+        "song:glass_roof"
+      ],
+      "lines": [
+        "c.glass1",
+        "c.glass2",
+        "c.glass3",
+        "c.glass4",
+        "c.glass5"
+      ]
+    },
+    {
+      "requires": [
+        "song:relay_lights"
+      ],
+      "lines": [
+        "c.relay1",
+        "c.relay2",
+        "c.relay3",
+        "c.relay4",
+        "c.relay5"
+      ]
+    },
+    {
+      "requires": [
+        "topic:water",
+        "hype"
+      ],
+      "lines": [
+        "reply.water.hype",
+        "reply.water.hype.1",
+        "reply.water.hype.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:food",
+        "hype"
+      ],
+      "lines": [
+        "reply.food.hype",
+        "reply.food.hype.1",
+        "reply.food.hype.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:conflict",
+        "hype"
+      ],
+      "lines": [
+        "reply.conflict.hype",
+        "reply.conflict.hype.1",
+        "reply.conflict.hype.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:warhead",
+        "hype"
+      ],
+      "lines": [
+        "reply.warhead.hype",
+        "reply.warhead.hype.1",
+        "reply.warhead.hype.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:resources",
+        "hype"
+      ],
+      "lines": [
+        "reply.resources.hype",
+        "reply.resources.hype.1",
+        "reply.resources.hype.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:casualties",
+        "hype"
+      ],
+      "lines": [
+        "reply.casualties.hype",
+        "reply.casualties.hype.1",
+        "reply.casualties.hype.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:water",
+        "repeat"
+      ],
+      "lines": [
+        "reply.water.repeat",
+        "reply.water.repeat.1",
+        "reply.water.repeat.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:food",
+        "repeat"
+      ],
+      "lines": [
+        "reply.food.repeat",
+        "reply.food.repeat.1",
+        "reply.food.repeat.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:conflict",
+        "repeat"
+      ],
+      "lines": [
+        "reply.conflict.repeat",
+        "reply.conflict.repeat.1",
+        "reply.conflict.repeat.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:warhead",
+        "repeat"
+      ],
+      "lines": [
+        "reply.warhead.repeat",
+        "reply.warhead.repeat.1",
+        "reply.warhead.repeat.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:resources",
+        "repeat"
+      ],
+      "lines": [
+        "reply.resources.repeat",
+        "reply.resources.repeat.1",
+        "reply.resources.repeat.2"
+      ]
+    },
+    {
+      "requires": [
+        "topic:casualties",
+        "repeat"
+      ],
+      "lines": [
+        "reply.casualties.repeat",
+        "reply.casualties.repeat.1",
+        "reply.casualties.repeat.2"
+      ]
+    },
+    {
+      "requires": [
+        "word:food"
+      ],
+      "lines": [
+        "listener.word.food0",
+        "listener.word.food1",
+        "listener.word.food2"
+      ]
+    },
+    {
+      "requires": [
+        "word:battery"
+      ],
+      "lines": [
+        "listener.word.battery0",
+        "listener.word.battery1",
+        "listener.word.battery2"
+      ]
+    },
+    {
+      "requires": [
+        "word:weather"
+      ],
+      "lines": [
+        "listener.word.weather0",
+        "listener.word.weather1",
+        "listener.word.weather2"
+      ]
+    },
+    {
+      "requires": [
+        "word:family"
+      ],
+      "lines": [
+        "listener.word.family0",
+        "listener.word.family1",
+        "listener.word.family2"
+      ]
+    },
+    {
+      "requires": [
+        "word:water"
+      ],
+      "lines": [
+        "c.water1",
+        "c.water2",
+        "c.water3",
+        "c.water4",
+        "c.water5"
+      ]
+    },
+    {
+      "requires": [
+        "word:hello"
+      ],
+      "lines": [
+        "c.hello1",
+        "c.hello2",
+        "c.hello3",
+        "c.hello4",
+        "c.hello5"
+      ]
+    },
+    {
+      "requires": [
+        "topic:water"
+      ],
+      "lines": [
+        "reply.water.fact",
+        "reply.water.fact.1",
+        "reply.water.fact.2",
+        "reply.water.fact.3"
+      ]
+    },
+    {
+      "requires": [
+        "topic:food"
+      ],
+      "lines": [
+        "reply.food.fact",
+        "reply.food.fact.1",
+        "reply.food.fact.2",
+        "reply.food.fact.3"
+      ]
+    },
+    {
+      "requires": [
+        "topic:conflict"
+      ],
+      "lines": [
+        "reply.conflict.fact",
+        "reply.conflict.fact.1",
+        "reply.conflict.fact.2",
+        "reply.conflict.fact.3"
+      ]
+    },
+    {
+      "requires": [
+        "topic:warhead"
+      ],
+      "lines": [
+        "reply.warhead.fact",
+        "reply.warhead.fact.1",
+        "reply.warhead.fact.2",
+        "reply.warhead.fact.3"
+      ]
+    },
+    {
+      "requires": [
+        "topic:resources"
+      ],
+      "lines": [
+        "reply.resources.fact",
+        "reply.resources.fact.1",
+        "reply.resources.fact.2",
+        "reply.resources.fact.3"
+      ]
+    },
+    {
+      "requires": [
+        "topic:casualties"
+      ],
+      "lines": [
+        "reply.casualties.fact",
+        "reply.casualties.fact.1",
+        "reply.casualties.fact.2",
+        "reply.casualties.fact.3"
+      ]
+    },
+    {
+      "requires": [
+        "low_trust"
+      ],
+      "lines": [
+        "listener.state.doubt1",
+        "listener.state.doubt2"
+      ]
+    },
+    {
+      "requires": [
+        "good_signal"
+      ],
+      "lines": [
+        "listener.state.steady1",
+        "listener.state.steady2"
+      ]
+    },
+    {
+      "requires": [
+        "from_depot"
+      ],
+      "lines": [
+        "listener.state.depot1",
+        "listener.state.depot2"
+      ]
+    },
+    {
+      "requires": [],
+      "lines": [
+        "c.other1",
+        "c.other2",
+        "c.other3",
+        "c.other4",
+        "c.other5"
+      ]
+    }
+  ],
+  "keywords": {
+    "water": "words.water",
+    "hello": "words.hello",
+    "family": "words.family",
+    "weather": "words.weather",
+    "battery": "words.battery",
+    "food": "words.food"
+  }
+}
